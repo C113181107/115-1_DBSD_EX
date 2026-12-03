@@ -1,4 +1,8 @@
 <?php
+
+require("about_me.php");
+echo "W13_EX04<br/><HR>";
+
 session_start();  // 啟用交談期
 $username = "";
 $password = "";
