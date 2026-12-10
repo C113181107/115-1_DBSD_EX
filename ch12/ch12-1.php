@@ -44,6 +44,6 @@ if (isset($_POST["Query"])) {
 <form method="post" action="ch12-1.php">
     <textarea name="Sql" cols="50">
          <?php echo $sql ?>
-      </textarea>
+    </textarea>
     <input type="submit" name="Query" value="OK">
 </form>
